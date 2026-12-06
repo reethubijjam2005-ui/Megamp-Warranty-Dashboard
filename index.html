@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Megamp | Warranty Dashboard</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>MEGAMP</h1>
+        <p>Battery Warranty Management System</p>
+    </header>
+
+    <!-- Main Dashboard -->
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Warranty Claims Dashboard</h2>
+            <p>Manage and track customer battery warranty claims.</p>
+        </section>
+
+        <!-- Summary Cards -->
+        <section class="summary-cards">
+
+            <div class="card">
+                <h3>Total Claims</h3>
+                <p id="totalClaims">0</p>
+            </div>
+
+            <div class="card">
+                <h3>New</h3>
+                <p id="newClaims">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Inspection</h3>
+                <p id="inspectionClaims">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Approved</h3>
+                <p id="approvedClaims">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Rejected</h3>
+                <p id="rejectedClaims">0</p>
+            </div>
+
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="filters">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by claim number or serial number"
+            >
+
+            <select id="statusFilter">
+                <option value="All">All Statuses</option>
+                <option value="New">New</option>
+                <option value="Inspection">Inspection</option>
+                <option value="Approved">Approved</option>
+                <option value="Rejected">Rejected</option>
+            </select>
+
+        </section>
+
+        <!-- Claims Table -->
+        <section class="table-section">
+
+            <h2>All Warranty Claims</h2>
+
+            <div class="table-container">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Claim Number</th>
+                            <th>Serial Number</th>
+                            <th>Battery Model</th>
+                            <th>City</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="claimsTable">
+                        <!-- JavaScript will display claims here -->
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

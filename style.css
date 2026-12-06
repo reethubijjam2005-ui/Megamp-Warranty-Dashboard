@@ -1,0 +1,370 @@
+
+/* =================================
+   MEGAMP WARRANTY DASHBOARD
+   Main Styling
+================================= */
+
+/* 1. Reset default browser styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Main website appearance */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #243047;
+    line-height: 1.6;
+}
+
+/* 3. Header section */
+
+header {
+    background: #14243e;
+    color: white;
+    padding: 22px 5%;
+    border-bottom: 4px solid #f28c28;
+}
+
+header h1 {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-top: 3px;
+}
+
+/* 4. Main container */
+
+.container {
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 35px 5%;
+}
+
+/* 5. Welcome section */
+
+.welcome {
+    margin-bottom: 28px;
+}
+
+.welcome h2 {
+    font-size: 27px;
+    color: #14243e;
+    margin-bottom: 5px;
+}
+
+.welcome p {
+    color: #788398;
+    font-size: 14px;
+}
+
+/* 6. Summary cards */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+    margin-bottom: 32px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e5e9f0;
+    border-left: 4px solid #f28c28;
+    box-shadow: 0 3px 12px rgba(20, 36, 62, 0.05);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(20, 36, 62, 0.10);
+}
+
+.card h3 {
+    color: #788398;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: 700;
+    color: #14243e;
+}
+
+/* 7. Search and filter section */
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filters input,
+.filters select {
+    background: white;
+    padding: 13px 15px;
+    border: 1px solid #dce2eb;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.filters input {
+    flex: 1;
+    min-width: 0;
+}
+
+.filters select {
+    width: 210px;
+    cursor: pointer;
+}
+
+.filters input:focus,
+.filters select:focus {
+    border-color: #f28c28;
+    box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.12);
+}
+
+/* 8. Claims table section */
+
+.table-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e5e9f0;
+    box-shadow: 0 3px 12px rgba(20, 36, 62, 0.04);
+}
+
+.table-section h2 {
+    color: #14243e;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* 9. Table styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+thead {
+    background: #14243e;
+    color: white;
+}
+
+th {
+    padding: 15px 12px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 13px;
+}
+
+tbody tr:hover {
+    background: #f7f9fc;
+}
+
+/* 10. Status badges */
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-new {
+    background: #e4efff;
+    color: #2563a6;
+}
+
+.status-inspection {
+    background: #fff1d9;
+    color: #a7650a;
+}
+
+.status-approved {
+    background: #dcf5e5;
+    color: #18743d;
+}
+
+.status-rejected {
+    background: #ffe3e3;
+    color: #b83232;
+}
+
+/* 11. Action buttons */
+
+.action-btn {
+    background: #f28c28;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.action-btn:hover {
+    background: #d97412;
+}
+
+.action-btn:disabled {
+    background: #aab2bf;
+    cursor: not-allowed;
+}
+
+/* 12. Empty table message */
+
+.empty-message {
+    text-align: center;
+    padding: 30px;
+    color: #788398;
+}
+
+/* 13. Responsive design for tablets */
+
+@media (max-width: 1000px) {
+    .summary-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* 14. Responsive design for mobile */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 22px 4%;
+    }
+
+    .summary-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card p {
+        font-size: 25px;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .filters select {
+        width: 100%;
+    }
+
+    .welcome h2 {
+        font-size: 22px;
+    }
+
+    .table-section {
+        padding: 15px;
+    }
+}
+
+/* Step 5: Action button improvements */
+
+.action-group {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.approve-btn {
+    background-color: #23965b;
+}
+
+.approve-btn:hover {
+    background-color: #187744;
+}
+
+.reject-btn {
+    background-color: #d94b4b;
+}
+
+.reject-btn:hover {
+    background-color: #b83232;
+}
+
+.completed-text {
+    color: #788398;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Final dashboard polish */
+
+html {
+    scroll-behavior: smooth;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid rgba(242, 140, 40, 0.35);
+    outline-offset: 2px;
+}
+
+.action-btn {
+    white-space: nowrap;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+.card,
+.table-section {
+    transition: box-shadow 0.2s ease;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    th, td {
+        white-space: nowrap;
+    }
+}
