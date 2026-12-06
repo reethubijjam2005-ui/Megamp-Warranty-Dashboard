@@ -1,113 +1,169 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Megamp | Warranty Dashboard</title>
-
-    <!-- Connect CSS file -->
+    <title>Megamp | Battery Warranty Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="#dashboard">
+                <span class="brand-mark">M</span>
+                <span>
+                    <strong>MEGAMP</strong>
+                    <small>Warranty Portal</small>
+                </span>
+            </a>
 
-    <!-- Website Header -->
-    <header>
-        <h1>MEGAMP</h1>
-        <p>Battery Warranty Management System</p>
-    </header>
+            <p class="menu-heading">WORKSPACE</p>
+            <nav class="side-nav" aria-label="Main navigation">
+                <a class="nav-link active" href="#dashboard"><span class="nav-icon">▦</span> Dashboard</a>
+                <a class="nav-link" href="#claims"><span class="nav-icon">▤</span> Claim List</a>
+                <a class="nav-link" href="#claims"><span class="nav-icon">＋</span> New Claim</a>
+                <a class="nav-link" href="#summary"><span class="nav-icon">▥</span> Reports</a>
+            </nav>
 
-    <!-- Main Dashboard -->
-    <main class="container">
+            <p class="menu-heading settings-heading">PREFERENCES</p>
+            <nav class="side-nav" aria-label="Preferences">
+                <a class="nav-link" href="#about"><span class="nav-icon">⚙</span> Settings</a>
+                <a class="nav-link" href="#about"><span class="nav-icon">ⓘ</span> Help &amp; Support</a>
+            </nav>
 
-        <section class="welcome">
-            <h2>Warranty Claims Dashboard</h2>
-            <p>Manage and track customer battery warranty claims.</p>
-        </section>
-
-        <!-- Summary Cards -->
-        <section class="summary-cards">
-
-            <div class="card">
-                <h3>Total Claims</h3>
-                <p id="totalClaims">0</p>
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">A</div>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>Dashboard preview</small>
+                    </div>
+                </div>
+                <p class="sidebar-foot">Megamp Industries · Warranty Management</p>
             </div>
+        </aside>
 
-            <div class="card">
-                <h3>New</h3>
-                <p id="newClaims">0</p>
+        <main class="main-area" id="dashboard">
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">WORKSPACE / OVERVIEW</p>
+                    <h1>Warranty Dashboard</h1>
+                </div>
+                <div class="topbar-right">
+                    <span class="system-status"><i></i> System overview</span>
+                    <div class="top-avatar">A</div>
+                </div>
+            </header>
+
+            <div class="content">
+                <section class="welcome-row">
+                    <div>
+                        <h2>Welcome back!</h2>
+                        <p>Here is what is happening with your battery warranty claims.</p>
+                    </div>
+                    <a class="primary-link" href="#claims">View claims <span>→</span></a>
+                </section>
+
+                <section class="summary-grid" id="summary" aria-label="Claim summary">
+                    <article class="summary-card total-card">
+                        <div class="summary-top"><span>Total Claims</span><span class="summary-icon">▤</span></div>
+                        <strong id="totalClaims">0</strong>
+                        <small>All submitted claims</small>
+                    </article>
+
+                    <article class="summary-card new-card">
+                        <div class="summary-top"><span>New</span><span class="summary-icon">＋</span></div>
+                        <strong id="newClaims">0</strong>
+                        <small>Awaiting review</small>
+                    </article>
+
+                    <article class="summary-card inspection-card">
+                        <div class="summary-top"><span>Inspection</span><span class="summary-icon">⌕</span></div>
+                        <strong id="inspectionClaims">0</strong>
+                        <small>Under inspection</small>
+                    </article>
+
+                    <article class="summary-card approved-card">
+                        <div class="summary-top"><span>Approved</span><span class="summary-icon">✓</span></div>
+                        <strong id="approvedClaims">0</strong>
+                        <small>Claims approved</small>
+                    </article>
+
+                    <article class="summary-card rejected-card">
+                        <div class="summary-top"><span>Rejected</span><span class="summary-icon">×</span></div>
+                        <strong id="rejectedClaims">0</strong>
+                        <small>Claims rejected</small>
+                    </article>
+                </section>
+
+                <section class="claims-panel" id="claims">
+                    <div class="panel-heading">
+                        <div>
+                            <p class="eyebrow">CLAIM MANAGEMENT</p>
+                            <h2>All Warranty Claims</h2>
+                            <p class="panel-subtitle">Search, review and update customer battery claims.</p>
+                        </div>
+                        <span class="record-count" id="recordCount">15 records</span>
+                    </div>
+
+                    <div class="toolbar">
+                        <label class="search-box">
+                            <span aria-hidden="true">⌕</span>
+                            <input
+                                type="search"
+                                id="searchInput"
+                                placeholder="Search claim number or serial number..."
+                                aria-label="Search claims"
+                            >
+                        </label>
+
+                        <label class="filter-box">
+                            <span class="sr-only">Filter by status</span>
+                            <select id="statusFilter">
+                                <option value="All">All statuses</option>
+                                <option value="New">New</option>
+                                <option value="Inspection">Inspection</option>
+                                <option value="Approved">Approved</option>
+                                <option value="Rejected">Rejected</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>CLAIM NUMBER</th>
+                                    <th>SERIAL NUMBER</th>
+                                    <th>BATTERY MODEL</th>
+                                    <th>CITY</th>
+                                    <th>DATE</th>
+                                    <th>STATUS</th>
+                                    <th>ACTION</th>
+                                </tr>
+                            </thead>
+                            <tbody id="claimsTable">
+                                <tr>
+                                    <td colspan="7" class="empty-message">Loading claims...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="panel-footer">
+                        <span>Sample warranty claim records for demonstration</span>
+                        <span>15 sample claims</span>
+                    </div>
+                </section>
+
+                <footer class="page-footer" id="about">
+                    <span>© 2026 Megamp Industries · Battery Warranty Management System</span>
+                    <span>Frontend demonstration</span>
+                </footer>
             </div>
+        </main>
+    </div>
 
-            <div class="card">
-                <h3>Inspection</h3>
-                <p id="inspectionClaims">0</p>
-            </div>
-
-            <div class="card">
-                <h3>Approved</h3>
-                <p id="approvedClaims">0</p>
-            </div>
-
-            <div class="card">
-                <h3>Rejected</h3>
-                <p id="rejectedClaims">0</p>
-            </div>
-
-        </section>
-
-        <!-- Search and Filter -->
-        <section class="filters">
-
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="Search by claim number or serial number"
-            >
-
-            <select id="statusFilter">
-                <option value="All">All Statuses</option>
-                <option value="New">New</option>
-                <option value="Inspection">Inspection</option>
-                <option value="Approved">Approved</option>
-                <option value="Rejected">Rejected</option>
-            </select>
-
-        </section>
-
-        <!-- Claims Table -->
-        <section class="table-section">
-
-            <h2>All Warranty Claims</h2>
-
-            <div class="table-container">
-                <table>
-
-                    <thead>
-                        <tr>
-                            <th>Claim Number</th>
-                            <th>Serial Number</th>
-                            <th>Battery Model</th>
-                            <th>City</th>
-                            <th>Date</th>
-                            <th>Status</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-
-                    <tbody id="claimsTable">
-                        <!-- JavaScript will display claims here -->
-                    </tbody>
-
-                </table>
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Connect JavaScript file -->
     <script src="script.js"></script>
-
 </body>
 </html>
