@@ -1,0 +1,21 @@
+
+MEGAMP BATTERY WARRANTY CLAIMS DASHBOARD
+
+Future Improvements:
+
+1. Add secure employee login and authentication.
+2. Connect the dashboard to a real database.
+3. Add Excel and PDF export functionality.
+4. Send notifications whenever claim status changes.
+5. Add monthly warranty claim analytics.
+6. Maintain claim history and audit logs.
+7. Add role-based access for employees and managers.
+
+AI Tools Used:
+
+ChatGPT was used as an AI assistance tool for understanding
+HTML, CSS and JavaScript concepts, debugging guidance,
+and improving the project structure and documentation.
+
+All project functionality was reviewed and tested in the
+browser.
