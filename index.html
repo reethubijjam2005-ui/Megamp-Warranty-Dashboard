@@ -9,6 +9,8 @@
 </head>
 <body>
   <div class="app-shell">
+
+    <!-- Sidebar -->
     <aside class="sidebar">
       <a class="brand" href="#" data-view="dashboard">
         <span class="brand-mark">M</span>
@@ -32,12 +34,16 @@
       <div class="sidebar-bottom">
         <div class="profile">
           <div class="avatar">A</div>
-          <div><strong>Administrator</strong><small>Dashboard preview</small></div>
+          <div>
+            <strong>Administrator</strong>
+            <small>Dashboard preview</small>
+          </div>
         </div>
         <p class="sidebar-foot">Megamp Industries · Warranty Management</p>
       </div>
     </aside>
 
+    <!-- Main Content -->
     <main class="main-area">
       <header class="topbar">
         <div>
@@ -52,7 +58,7 @@
 
       <div class="content">
 
-        <!-- Dashboard -->
+        <!-- Dashboard View -->
         <section class="view-section" id="dashboardView">
           <div class="welcome-row">
             <div>
@@ -65,23 +71,32 @@
           <section class="summary-grid" id="summary">
             <article class="summary-card total-card">
               <div class="summary-top"><span>Total Claims</span><span class="summary-icon">▤</span></div>
-              <strong id="totalClaims">0</strong><small>All submitted claims</small>
+              <strong id="totalClaims">0</strong>
+              <small>All submitted claims</small>
             </article>
+
             <article class="summary-card new-card">
               <div class="summary-top"><span>New</span><span class="summary-icon">＋</span></div>
-              <strong id="newClaims">0</strong><small>Awaiting review</small>
+              <strong id="newClaims">0</strong>
+              <small>Awaiting review</small>
             </article>
+
             <article class="summary-card inspection-card">
               <div class="summary-top"><span>Inspection</span><span class="summary-icon">⌕</span></div>
-              <strong id="inspectionClaims">0</strong><small>Under inspection</small>
+              <strong id="inspectionClaims">0</strong>
+              <small>Under inspection</small>
             </article>
+
             <article class="summary-card approved-card">
               <div class="summary-top"><span>Approved</span><span class="summary-icon">✓</span></div>
-              <strong id="approvedClaims">0</strong><small>Claims approved</small>
+              <strong id="approvedClaims">0</strong>
+              <small>Claims approved</small>
             </article>
+
             <article class="summary-card rejected-card">
               <div class="summary-top"><span>Rejected</span><span class="summary-icon">×</span></div>
-              <strong id="rejectedClaims">0</strong><small>Claims rejected</small>
+              <strong id="rejectedClaims">0</strong>
+              <small>Claims rejected</small>
             </article>
           </section>
 
@@ -94,6 +109,7 @@
               </div>
               <button class="text-link" data-go="claims">View all claims →</button>
             </div>
+
             <div class="toolbar">
               <label class="search-box">
                 <span>⌕</span>
@@ -109,6 +125,7 @@
                 </select>
               </label>
             </div>
+
             <div class="table-wrap">
               <table>
                 <thead>
@@ -125,6 +142,7 @@
                 <tbody id="dashboardTable"></tbody>
               </table>
             </div>
+
             <div class="panel-footer">
               <span id="dashboardCount">0 records</span>
               <span>Sample warranty claim records</span>
@@ -132,7 +150,7 @@
           </section>
         </section>
 
-        <!-- Claim List -->
+        <!-- Claims View -->
         <section class="view-section hidden" id="claimsView">
           <div class="section-intro">
             <div>
@@ -141,6 +159,7 @@
             </div>
             <button class="primary-link" data-go="new-claim">＋ New Claim</button>
           </div>
+
           <section class="claims-panel">
             <div class="toolbar">
               <label class="search-box">
@@ -157,6 +176,7 @@
                 </select>
               </label>
             </div>
+
             <div class="table-wrap">
               <table>
                 <thead>
@@ -173,6 +193,7 @@
                 <tbody id="claimsTable"></tbody>
               </table>
             </div>
+
             <div class="panel-footer">
               <span id="claimsCount">0 records</span>
               <span>Warranty claim register</span>
@@ -180,7 +201,7 @@
           </section>
         </section>
 
-        <!-- New Claim -->
+        <!-- New Claim View -->
         <section class="view-section hidden" id="newClaimView">
           <div class="section-intro">
             <div>
@@ -188,14 +209,24 @@
               <p>Enter the customer and battery details below.</p>
             </div>
           </div>
+
           <section class="form-panel">
             <form id="newClaimForm">
               <div class="form-grid">
-                <label>Serial Number<input name="serial" required maxlength="40" placeholder="Example: MB12-240610-0001"></label>
-                <label>Battery Model<input name="model" required maxlength="40" placeholder="Example: MB-12V-100Ah"></label>
-                <label>Customer City<input name="city" required maxlength="50" placeholder="Enter city"></label>
-                <label>Claim Date<input name="date" type="date" required></label>
+                <label>Serial Number
+                  <input name="serial" required maxlength="40" placeholder="Example: MB12-240610-0001">
+                </label>
+                <label>Battery Model
+                  <input name="model" required maxlength="40" placeholder="Example: MB-12V-100Ah">
+                </label>
+                <label>Customer City
+                  <input name="city" required maxlength="50" placeholder="Enter city">
+                </label>
+                <label>Claim Date
+                  <input name="date" type="date" required>
+                </label>
               </div>
+
               <div class="form-actions">
                 <button type="submit" class="primary-button">Submit Claim</button>
                 <button type="reset" class="secondary-button">Clear Form</button>
@@ -205,7 +236,7 @@
           </section>
         </section>
 
-        <!-- Reports -->
+        <!-- Reports View -->
         <section class="view-section hidden" id="reportsView">
           <div class="section-intro">
             <div>
@@ -213,23 +244,27 @@
               <p>Overview of claim status and processing.</p>
             </div>
           </div>
+
           <section class="summary-grid report-grid">
             <article class="summary-card total-card">
               <div class="summary-top">Total Claims</div>
               <strong id="reportTotal">0</strong>
               <small>All claims received</small>
             </article>
+
             <article class="summary-card new-card">
               <div class="summary-top">Pending Claims</div>
               <strong id="reportPending">0</strong>
               <small>New and inspection</small>
             </article>
+
             <article class="summary-card approved-card">
               <div class="summary-top">Approval Rate</div>
               <strong id="reportRate">0%</strong>
               <small>Of all claims</small>
             </article>
           </section>
+
           <section class="claims-panel report-panel">
             <div class="panel-heading">
               <div>
@@ -237,7 +272,9 @@
                 <p class="panel-subtitle">Current number of claims in each status.</p>
               </div>
             </div>
+
             <div id="reportBreakdown" class="breakdown"></div>
+
             <div class="panel-footer">
               <span>Reports update automatically when claims change.</span>
               <button class="text-link" id="downloadReport">Download CSV ↓</button>
@@ -245,7 +282,7 @@
           </section>
         </section>
 
-        <!-- Settings -->
+        <!-- Settings View -->
         <section class="view-section hidden" id="settingsView">
           <div class="section-intro">
             <div>
@@ -253,21 +290,31 @@
               <p>Manage your dashboard preferences.</p>
             </div>
           </div>
+
           <section class="form-panel settings-panel">
             <h3>Dashboard Preferences</h3>
+
             <label class="setting-row">
-              <span><strong>Show system overview</strong><small>Display system status in the header.</small></span>
+              <span>
+                <strong>Show system overview</strong>
+                <small>Display system status in the header.</small>
+              </span>
               <input type="checkbox" id="statusToggle" checked>
             </label>
+
             <label class="setting-row">
-              <span><strong>Confirm claim decisions</strong><small>Ask before approving or rejecting a claim.</small></span>
+              <span>
+                <strong>Confirm claim decisions</strong>
+                <small>Ask before approving or rejecting a claim.</small>
+              </span>
               <input type="checkbox" id="confirmToggle" checked>
             </label>
+
             <p class="form-note" id="settingsMessage" role="status">Your preferences are saved in this browser.</p>
           </section>
         </section>
 
-        <!-- Help and Support -->
+        <!-- Help View -->
         <section class="view-section hidden" id="helpView">
           <div class="section-intro">
             <div>
@@ -275,43 +322,63 @@
               <p>Quick guide to using the warranty dashboard.</p>
             </div>
           </div>
+
           <section class="form-panel help-panel">
             <h3>How to use the dashboard</h3>
+
             <div class="help-item">
               <strong>1. View claims</strong>
               <p>Open Claim List to see all claims. Use search and status filters to find a record.</p>
             </div>
+
             <div class="help-item">
               <strong>2. Add a claim</strong>
               <p>Open New Claim and fill in the serial number, battery model, city and claim date.</p>
             </div>
+
             <div class="help-item">
               <strong>3. Process a claim</strong>
               <p>Select Start Inspection for a new claim. Then approve or reject it after inspection.</p>
             </div>
+
             <div class="help-item">
               <strong>4. View reports</strong>
               <p>Open Reports to see the latest claim totals and status breakdown.</p>
             </div>
+
             <p class="form-note">This is a frontend demonstration using browser storage. It does not connect to a live company database.</p>
           </section>
         </section>
 
         <!-- Project Deliverables -->
-        <section style="background: #f1f5f9; padding: 20px; margin: 20px 0; border-radius: 10px;">
-          <h2>Project Deliverables</h2>
+        <section class="claims-panel" style="margin-top: 30px; padding: 24px;">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">PROJECT DOCUMENTATION</p>
+              <h2>Project Deliverables</h2>
+              <p class="panel-subtitle">Access the supporting documents for this project.</p>
+            </div>
+          </div>
 
-          <p>
-            <a href="Megamp_Backend_Proposal_..pdf" target="_blank" rel="noopener">
+          <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 20px;">
+            <a
+              href="./Megamp_Backend_Proposal_..pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="display: inline-block; padding: 12px 20px; background: #172b4d; color: white; border-radius: 8px; text-decoration: none;"
+            >
               View Backend Proposal (PDF)
             </a>
-          </p>
 
-          <p>
-            <a href="notes.txt" target="_blank" rel="noopener">
+            <a
+              href="./notes.txt"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="display: inline-block; padding: 12px 20px; background: #172b4d; color: white; border-radius: 8px; text-decoration: none;"
+            >
               View Project Notes (TXT)
             </a>
-          </p>
+          </div>
         </section>
 
         <!-- Footer -->
@@ -324,6 +391,7 @@
     </main>
   </div>
 
+  <!-- Dashboard JavaScript -->
   <script src="script.js"></script>
 </body>
 </html>
