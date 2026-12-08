@@ -1,21 +1,38 @@
-
 MEGAMP BATTERY WARRANTY CLAIMS DASHBOARD
 
-Future Improvements:
+1. Project Overview
 
-1. Add secure employee login and authentication.
-2. Connect the dashboard to a real database.
-3. Add Excel and PDF export functionality.
-4. Send notifications whenever claim status changes.
-5. Add monthly warranty claim analytics.
-6. Maintain claim history and audit logs.
-7. Add role-based access for employees and managers.
+The Megamp Battery Warranty Claims Dashboard is a web-based application designed to simplify warranty claim management. It allows users to submit new claims, view claim details, track statuses, search records, and generate basic reports through a user-friendly interface.
 
-AI Tools Used:
+2. Key Features
 
-ChatGPT was used as an AI assistance tool for understanding
-HTML, CSS and JavaScript concepts, debugging guidance,
-and improving the project structure and documentation.
+Dashboard displaying total claims and their statuses.
+New warranty claim submission.
+Search and filter claims.
+Track New, Inspection, Approved, and Rejected claims.
+Reports with claim statistics.
+Settings and Help sections.
+Supporting project documents.
 
-All project functionality was reviewed and tested in the
-browser.
+3. Future Improvements
+
+Implement secure employee login and authentication.
+Integrate a database such as MySQL for permanent data storage.
+Add Excel and PDF report export options.
+Enable automatic email and SMS notifications for status updates.
+Introduce monthly and yearly claim analytics.
+Maintain claim history and audit logs.
+Implement role-based access for employees and managers.
+Add document uploads for invoices and warranty cards.
+Provide a customer portal for online claim tracking.
+Deploy the application on a cloud platform.
+
+4. AI Tools Used
+
+ChatGPT was used as an AI assistance tool for understanding HTML, CSS, and JavaScript concepts, debugging errors, improving code structure, and preparing project documentation. The implementation was reviewed and tested in a web browser.
+
+5. Testing and Conclusion
+
+The dashboard was tested in a web browser to review navigation, claim submission, search, filtering, reporting, and document links.
+
+The project demonstrates a basic digital approach to battery warranty claim management. With future enhancements, it can be developed into a secure, scalable, and efficient warranty management system.
