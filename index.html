@@ -51,6 +51,8 @@
       </header>
 
       <div class="content">
+
+        <!-- Dashboard -->
         <section class="view-section" id="dashboardView">
           <div class="welcome-row">
             <div>
@@ -93,10 +95,19 @@
               <button class="text-link" data-go="claims">View all claims →</button>
             </div>
             <div class="toolbar">
-              <label class="search-box"><span>⌕</span><input type="search" id="dashboardSearch" placeholder="Search claim or serial number..."></label>
-              <label class="filter-box"><select id="dashboardFilter" aria-label="Filter dashboard claims">
-                <option value="All">All statuses</option><option>New</option><option>Inspection</option><option>Approved</option><option>Rejected</option>
-              </select></label>
+              <label class="search-box">
+                <span>⌕</span>
+                <input type="search" id="dashboardSearch" placeholder="Search claim or serial number...">
+              </label>
+              <label class="filter-box">
+                <select id="dashboardFilter" aria-label="Filter dashboard claims">
+                  <option value="All">All statuses</option>
+                  <option>New</option>
+                  <option>Inspection</option>
+                  <option>Approved</option>
+                  <option>Rejected</option>
+                </select>
+              </label>
             </div>
             <div class="table-wrap">
               <table>
@@ -114,10 +125,14 @@
                 <tbody id="dashboardTable"></tbody>
               </table>
             </div>
-            <div class="panel-footer"><span id="dashboardCount">0 records</span><span>Sample warranty claim records</span></div>
+            <div class="panel-footer">
+              <span id="dashboardCount">0 records</span>
+              <span>Sample warranty claim records</span>
+            </div>
           </section>
         </section>
 
+        <!-- Claim List -->
         <section class="view-section hidden" id="claimsView">
           <div class="section-intro">
             <div>
@@ -128,7 +143,10 @@
           </div>
           <section class="claims-panel">
             <div class="toolbar">
-              <label class="search-box"><span>⌕</span><input type="search" id="claimsSearch" placeholder="Search claim number or serial number..."></label>
+              <label class="search-box">
+                <span>⌕</span>
+                <input type="search" id="claimsSearch" placeholder="Search claim number or serial number...">
+              </label>
               <label class="filter-box">
                 <select id="claimsFilter" aria-label="Filter claims">
                   <option value="All">All statuses</option>
@@ -155,10 +173,14 @@
                 <tbody id="claimsTable"></tbody>
               </table>
             </div>
-            <div class="panel-footer"><span id="claimsCount">0 records</span><span>Warranty claim register</span></div>
+            <div class="panel-footer">
+              <span id="claimsCount">0 records</span>
+              <span>Warranty claim register</span>
+            </div>
           </section>
         </section>
 
+        <!-- New Claim -->
         <section class="view-section hidden" id="newClaimView">
           <div class="section-intro">
             <div>
@@ -183,6 +205,7 @@
           </section>
         </section>
 
+        <!-- Reports -->
         <section class="view-section hidden" id="reportsView">
           <div class="section-intro">
             <div>
@@ -222,6 +245,7 @@
           </section>
         </section>
 
+        <!-- Settings -->
         <section class="view-section hidden" id="settingsView">
           <div class="section-intro">
             <div>
@@ -243,6 +267,7 @@
           </section>
         </section>
 
+        <!-- Help and Support -->
         <section class="view-section hidden" id="helpView">
           <div class="section-intro">
             <div>
@@ -272,14 +297,16 @@
           </section>
         </section>
 
-        <!-- Project deliverables -->
+        <!-- Project Deliverables -->
         <section style="background: #f1f5f9; padding: 20px; margin: 20px 0; border-radius: 10px;">
           <h2>Project Deliverables</h2>
+
           <p>
-            <a href="Megamp_Backend_Proposal.pdf" target="_blank" rel="noopener">
+            <a href="Megamp_Backend_Proposal_..pdf" target="_blank" rel="noopener">
               View Backend Proposal (PDF)
             </a>
           </p>
+
           <p>
             <a href="notes.txt" target="_blank" rel="noopener">
               View Project Notes (TXT)
@@ -287,10 +314,12 @@
           </p>
         </section>
 
+        <!-- Footer -->
         <footer class="page-footer">
           <span>© 2026 Megamp Industries · Battery Warranty Management System</span>
           <span>Frontend demonstration</span>
         </footer>
+
       </div>
     </main>
   </div>
